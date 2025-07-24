@@ -1,2 +1,6 @@
-.terraform/*
-*.tfstate*
+# Ignore Terraform working dir
+.terraform/
+
+# Ignore state files and backups
+*.tfstate
+*.tfstate.*
